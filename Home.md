@@ -6,8 +6,8 @@ Osmium is a mod that adds various quality of life features to Minecraft, similar
 
 ## Links
 
-Server Info:
-Command Info: 
-Option Info:
+- Server Info:
+- Command Info: 
+- Option Info:
 
 
