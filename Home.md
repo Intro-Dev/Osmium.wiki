@@ -6,8 +6,9 @@ Osmium is a mod that adds various quality of life features to Minecraft, similar
 
 ## Links
 
-- Server Info:
+- Server Info: https://github.com/Intro-Dev/Osmium/wiki/Server-Info
 - Command Info: https://github.com/Intro-Dev/Osmium/wiki/Command-Info
 - Option Info: https://github.com/Intro-Dev/Osmium/wiki/Option-Info
+- Enum Info: https://github.com/Intro-Dev/Osmium/wiki/Enum-Info
 
 
