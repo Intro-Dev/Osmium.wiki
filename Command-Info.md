@@ -8,7 +8,7 @@ The 3 variations of the command are
 - Boolean {identifier} {boolean}
 - Enum {identifier} {enum_type} {enum_value}
 
-A list of option identifiers and types can be found in https://github.com/Intro-Dev/Osmium/wiki/Option-Info
+A list of option identifiers and types can be found at https://github.com/Intro-Dev/Osmium/wiki/Option-Info
 
 ### Reset
 
