@@ -1,6 +1,6 @@
 ## This page contains a list of all options with their accompanying identifiers and types
 
-Boolean Options
+### Boolean Options
 
 | Name                    | Identifier              |
 |-------------------------|-------------------------|
@@ -15,7 +15,7 @@ Boolean Options
 | FlyBoostEnabled         | FlyBoostEnabled         |
 | DecreaseNetherParticles | DecreaseNetherParticles |
 
-Enum Options
+### Enum Options
 
 | Name                    | Identifier              | EnumType                                                |
 |-------------------------|-------------------------|---------------------------------------------------------|
@@ -24,7 +24,9 @@ Enum Options
 | BlockOutlineMode        | CustomBlockOutline      | com.intro.common.config.options.BlockOutlineMode        |
 | StatusEffectDisplayMode | StatusEffectDisplayMode | com.intro.common.config.options.StatusEffectDisplayMode |
 
-Other Options
+A list of all Enums and Enum states can be found here: https://github.com/Intro-Dev/Osmium/wiki/Enum-Info
+
+### Other Options
 
 | Name                        | Identifier                  | Type          |
 |-----------------------------|-----------------------------|---------------|
