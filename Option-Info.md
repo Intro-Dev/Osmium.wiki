@@ -14,6 +14,7 @@
 | FireworksDisabled       | FireworksDisabled       |
 | FlyBoostEnabled         | FlyBoostEnabled         |
 | DecreaseNetherParticles | DecreaseNetherParticles |
+| ArmorDisplayEnabled     | ArmorDisplayEnabled     |
 
 ### Enum Options
 
