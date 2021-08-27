@@ -15,7 +15,11 @@
 | FlyBoostEnabled         | FlyBoostEnabled         |
 | DecreaseNetherParticles | DecreaseNetherParticles |
 | ArmorDisplayEnabled     | ArmorDisplayEnabled     |
-
+| PingDisplayEnabled      | PingDisplayEnabled      |
+| KeystrokesRgb           | KeystrokesRgb           |
+| KeystrokesEnabled       | KeystrokesEnabled       |
+| CpsDisplayEnabled       | CpsDisplayEnabled       |
+ 
 ### Enum Options
 
 | Name                    | Identifier              | EnumType                                                |
@@ -31,8 +35,13 @@ A list of all Enums and Enum states can be found here: https://github.com/Intro-
 
 | Name                        | Identifier                  | Type          |
 |-----------------------------|-----------------------------|---------------|
-| ToggleSprintPosition        | ToggleSprintPosition        | Vector2Option |
-| FpsDisplayPosition          | FpsDisplayPosition          | Vector2Option |
+| ToggleSprintPosition        | ToggleSprintPosition        | ElementPositionOption |
+| FpsDisplayPosition          | FpsDisplayPosition          | ElementPositionOption |
 | FlyBoostAmount              | FlyBoostAmount              | DoubleOption  |
 | BlockOutlineColor           | BlockOutlineColor           | ColorOption   |
-| StatusEffectDisplayPosition | StatusEffectDisplayPosition | Vector2Option |
+| StatusEffectDisplayPosition | StatusEffectDisplayPosition | ElementPositionOption |
+| PingDisplayPosition         | PingDisplayPosition         | ElementPositionOption |
+| CpsDisplayPosition          | CpsDisplayPosition          | ElementPositionOption |
+| KeystrokesColor             | KeystrokesColor             | ColorOption   | 
+| KeystrokesPosition          | KeystrokesPosition          | ElementPositionOption |
+| KeystrokesAlpha             | KeystrokesAlpha             | DoubleOption
